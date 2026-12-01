@@ -71094,5 +71094,18 @@
     "start_date_local": "2026-11-29T14:21:08Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 26880.4,
+    "elevation_gain": 86.0,
+    "id": "21179020825",
+    "moving_time": 4987.0,
+    "name": "Fahrt am Morgen",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-30T07:36:46Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
