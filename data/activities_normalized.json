@@ -71107,5 +71107,18 @@
     "start_date_local": "2026-11-30T07:36:46Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 26224.9,
+    "elevation_gain": 101.0,
+    "id": "21193304921",
+    "moving_time": 4611.0,
+    "name": "Fahrt am Morgen",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-01T07:35:46Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
