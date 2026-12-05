@@ -71146,5 +71146,31 @@
     "start_date_local": "2026-12-04T13:31:48Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 4392.3,
+    "elevation_gain": 21.0,
+    "id": "21234432873",
+    "moving_time": 3726.0,
+    "name": "Vom Lui mit Lea auf den Weihnachtsmarkt",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-04T17:37:14Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 39082.6,
+    "elevation_gain": 255.0,
+    "id": "21235120821",
+    "moving_time": 4465.0,
+    "name": "Zwift - Georg Lutz's Meetup on Turf N Surf in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-05T10:00:02Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
