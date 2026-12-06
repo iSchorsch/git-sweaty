@@ -71172,5 +71172,18 @@
     "start_date_local": "2026-12-05T10:00:02Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 25998.7,
+    "elevation_gain": 112.0,
+    "id": "21254662070",
+    "moving_time": 4580.0,
+    "name": "Mittagsradfahrt",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-06T11:43:43Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

@@ -49273,6 +49273,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21235120821",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 11,
+      "name": "Mittagsradfahrt",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21254662070",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -95274,6 +95283,15 @@
           "distance": 25825.5,
           "elevation_gain": 81.0,
           "moving_time": 4823.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21254662070"
+          ],
+          "count": 1,
+          "distance": 25998.7,
+          "elevation_gain": 112.0,
+          "moving_time": 4580.0
         }
       },
       "VirtualRide": {
@@ -96732,7 +96750,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:03:28.628712+00:00",
+  "generated_at": "2026-12-06T22:08:22.049066+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
