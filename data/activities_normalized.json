@@ -71185,5 +71185,18 @@
     "start_date_local": "2026-12-06T11:43:43Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 33628.7,
+    "elevation_gain": 200.0,
+    "id": "21272628161",
+    "moving_time": 3609.0,
+    "name": "Zwift - Sand And Sequoias in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T12:37:25Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
