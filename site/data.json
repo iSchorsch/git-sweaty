@@ -49300,6 +49300,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21297052400",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 14,
+      "name": "Zwift - Sand And Sequoias in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21320527153",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -96347,6 +96356,15 @@
           "distance": 32745.4,
           "elevation_gain": 195.0,
           "moving_time": 3605.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21320527153"
+          ],
+          "count": 1,
+          "distance": 34851.1,
+          "elevation_gain": 200.0,
+          "moving_time": 3606.0
         }
       },
       "Walk": {
@@ -96786,7 +96804,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:18:08.878415+00:00",
+  "generated_at": "2026-12-13T05:45:13.608798+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
