@@ -71224,5 +71224,18 @@
     "start_date_local": "2026-12-12T14:38:18Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 30606.7,
+    "elevation_gain": 328.0,
+    "id": "21329666662",
+    "moving_time": 3621.0,
+    "name": "Zwift - Georg Lutz's Meetup on BRAEk-fast Crits and Grits in Scotland",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T11:00:02Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

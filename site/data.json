@@ -49309,6 +49309,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21320527153",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 11,
+      "name": "Zwift - Georg Lutz's Meetup on BRAEk-fast Crits and Grits in Scotland",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21329666662",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -96365,6 +96374,15 @@
           "distance": 34851.1,
           "elevation_gain": 200.0,
           "moving_time": 3606.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21329666662"
+          ],
+          "count": 1,
+          "distance": 30606.7,
+          "elevation_gain": 328.0,
+          "moving_time": 3621.0
         }
       },
       "Walk": {
@@ -96804,7 +96822,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:45:13.608798+00:00",
+  "generated_at": "2026-12-14T05:22:05.862252+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
