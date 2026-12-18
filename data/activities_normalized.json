@@ -71244,7 +71244,7 @@
     "elevation_gain": 84.0,
     "id": "21358185898",
     "moving_time": 4441.0,
-    "name": "Fahrt am Morgen",
+    "name": "Arbeitsweg",
     "raw_activity_type": "Ride",
     "raw_type": "Ride",
     "start_date_local": "2026-12-15T07:29:45Z",
@@ -71257,7 +71257,7 @@
     "elevation_gain": 90.0,
     "id": "21370079125",
     "moving_time": 4410.0,
-    "name": "Fahrt am Morgen",
+    "name": "Arbeitsweg",
     "raw_activity_type": "Ride",
     "raw_type": "Ride",
     "start_date_local": "2026-12-16T07:30:38Z",
@@ -71275,6 +71275,32 @@
     "raw_type": "Ride",
     "start_date_local": "2026-12-16T20:53:42Z",
     "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 26433.3,
+    "elevation_gain": 94.0,
+    "id": "21380959961",
+    "moving_time": 4630.0,
+    "name": "Arbeitsweg",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-17T07:32:12Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 33317.5,
+    "elevation_gain": 178.0,
+    "id": "21388822304",
+    "moving_time": 3656.0,
+    "name": "Zwift - Bon Voyage in France",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-18T14:54:38Z",
+    "type": "VirtualRide",
     "year": 2026
   }
 ]

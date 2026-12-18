@@ -49322,7 +49322,7 @@
     {
       "date": "2026-12-15",
       "hour": 7,
-      "name": "Fahrt am Morgen",
+      "name": "Arbeitsweg",
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/21358185898",
@@ -49331,7 +49331,7 @@
     {
       "date": "2026-12-16",
       "hour": 7,
-      "name": "Fahrt am Morgen",
+      "name": "Arbeitsweg",
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/21370079125",
@@ -49344,6 +49344,24 @@
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/21370100126",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 7,
+      "name": "Arbeitsweg",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21380959961",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 14,
+      "name": "Zwift - Bon Voyage in France",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21388822304",
       "year": 2026
     }
   ],
@@ -95374,6 +95392,15 @@
           "distance": 24367.7,
           "elevation_gain": 90.0,
           "moving_time": 4413.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21380959961"
+          ],
+          "count": 1,
+          "distance": 26433.3,
+          "elevation_gain": 94.0,
+          "moving_time": 4630.0
         }
       },
       "VirtualRide": {
@@ -96429,6 +96456,15 @@
           "distance": 30606.7,
           "elevation_gain": 328.0,
           "moving_time": 3621.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21388822304"
+          ],
+          "count": 1,
+          "distance": 33317.5,
+          "elevation_gain": 178.0,
+          "moving_time": 3656.0
         }
       },
       "Walk": {
@@ -96868,7 +96904,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:26:59.321420+00:00",
+  "generated_at": "2026-12-18T19:21:18.948606+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
