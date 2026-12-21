@@ -49381,6 +49381,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21411175385",
       "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 7,
+      "name": "Fahrt am Morgen",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21421753795",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -95419,6 +95428,15 @@
           "distance": 26433.3,
           "elevation_gain": 94.0,
           "moving_time": 4630.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21421753795"
+          ],
+          "count": 1,
+          "distance": 36552.2,
+          "elevation_gain": 127.0,
+          "moving_time": 6709.0
         }
       },
       "VirtualRide": {
@@ -96940,7 +96958,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T18:57:25.830949+00:00",
+  "generated_at": "2026-12-21T22:17:31.273156+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
