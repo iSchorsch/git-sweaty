@@ -49399,6 +49399,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21436847095",
       "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 13,
+      "name": "Zwift - Wandering Flats in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21463675929",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -96528,6 +96537,15 @@
           "distance": 33355.6,
           "elevation_gain": 197.0,
           "moving_time": 3629.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21463675929"
+          ],
+          "count": 1,
+          "distance": 32941.6,
+          "elevation_gain": 164.0,
+          "moving_time": 3611.0
         }
       },
       "Walk": {
@@ -96976,7 +96994,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:21:22.965176+00:00",
+  "generated_at": "2026-12-25T20:18:25.407280+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
