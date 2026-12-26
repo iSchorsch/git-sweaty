@@ -71367,5 +71367,18 @@
     "start_date_local": "2026-12-25T13:10:22Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 33318.3,
+    "elevation_gain": 177.0,
+    "id": "21472942622",
+    "moving_time": 3632.0,
+    "name": "Zwift - Bon Voyage in France",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-26T12:36:03Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
