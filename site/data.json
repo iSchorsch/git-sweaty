@@ -49417,6 +49417,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21472942622",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 19,
+      "name": "Abendradfahrt",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21477999162",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 13,
+      "name": "Zwift - Three Musketeers in France",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21485487895",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -95473,6 +95491,15 @@
           "distance": 33594.2,
           "elevation_gain": 139.0,
           "moving_time": 6082.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21477999162"
+          ],
+          "count": 1,
+          "distance": 3565.0,
+          "elevation_gain": 11.0,
+          "moving_time": 694.0
         }
       },
       "VirtualRide": {
@@ -96564,6 +96591,15 @@
           "distance": 33318.3,
           "elevation_gain": 177.0,
           "moving_time": 3632.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21485487895"
+          ],
+          "count": 1,
+          "distance": 36025.7,
+          "elevation_gain": 198.0,
+          "moving_time": 4035.0
         }
       },
       "Walk": {
@@ -97012,7 +97048,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:11:27.439368+00:00",
+  "generated_at": "2026-12-27T19:16:44.792835+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
