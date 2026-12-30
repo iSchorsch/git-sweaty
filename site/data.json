@@ -49462,6 +49462,24 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21499809400",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 7,
+      "name": "Fahrt am Morgen",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21514959210",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 7,
+      "name": "Fahrt am Morgen",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21524863184",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -95536,6 +95554,24 @@
           "distance": 25516.6,
           "elevation_gain": 92.0,
           "moving_time": 4847.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21514959210"
+          ],
+          "count": 1,
+          "distance": 31498.2,
+          "elevation_gain": 130.0,
+          "moving_time": 5549.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21524863184"
+          ],
+          "count": 1,
+          "distance": 14945.1,
+          "elevation_gain": 58.0,
+          "moving_time": 2866.0
         }
       },
       "VirtualRide": {
@@ -97102,7 +97138,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T21:38:53.953769+00:00",
+  "generated_at": "2026-12-30T23:36:47.884003+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
