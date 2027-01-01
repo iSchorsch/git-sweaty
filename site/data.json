@@ -49489,6 +49489,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21535774970",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 14,
+      "name": "Zwift - Turf N Surf in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21545114042",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -97154,9 +97163,22 @@
           "moving_time": 1771.0
         }
       }
+    },
+    "2027": {
+      "VirtualRide": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21545114042"
+          ],
+          "count": 1,
+          "distance": 31205.3,
+          "elevation_gain": 223.0,
+          "moving_time": 3616.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:07:10.548126+00:00",
+  "generated_at": "2027-01-01T21:30:30.569832+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/653810",
   "repo": "iSchorsch/git-sweaty",
@@ -97240,6 +97262,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
